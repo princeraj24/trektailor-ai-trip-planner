@@ -113,6 +113,10 @@ npm run build
 * GitHub: https://github.com/princeraj24
 * LinkedIn: https://www.linkedin.com/in/itsprince-raj/
 
+## Live Demo
+
+https://trektailor-ai-trip-planner.vercel.app
+
 ## License
 
 This project is created for educational and portfolio purposes.
